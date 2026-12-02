@@ -14,7 +14,7 @@
     "@single-studio/provider-supabase": "^0.18.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "react-router-dom": "^7.18.4",
+    "react-router-dom": "^7.18.7",
     "yjs": "^13.6.33"
   },
   "devDependencies": {
